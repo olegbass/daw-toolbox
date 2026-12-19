@@ -7,6 +7,8 @@
 
 Потрібна macOS 12 або новіша. Працює на Apple Silicon та Intel.
 
+**Підтримати автора:** https://send.monobank.ua/jar/9DTge4Wjbz (те саме посилання є в меню значка і в Settings → General).
+
 ## Встановлення
 
 1. Завантаж **DAW-Toolbox-….pkg** з [Releases](../../releases/latest) і відкрий його.
