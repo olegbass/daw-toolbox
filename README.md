@@ -1,96 +1,97 @@
 # DAW Toolbox
 
-Програма для Mac з двома функціями для **REAPER** і **Ableton Live** (11 і новіші):
+**English** · [Українська](README.uk.md)
 
-- **Project Manager** - вікно з усіма проєктами.
-- **Plugin Wheel** - колесо плагінів біля курсора.
+A free menu bar app for Mac that makes **REAPER** and **Ableton Live** (11 and newer) faster to work with. Two tools, one mouse click away:
 
-Потрібна macOS 12 або новіша. Працює на Apple Silicon та Intel.
+- **Project Manager**: every project you have in one window. Open, pin, find renders, go back to an older version.
+- **Plugin Wheel**: a radial plugin menu right at your cursor. Pick a plugin and it lands on the track under the mouse.
 
-**Підтримати автора:** https://send.monobank.ua/jar/9DTge4Wjbz (те саме посилання є в меню значка і в Settings → General).
+Works on macOS 12 or newer, Apple Silicon and Intel. It runs quietly in the menu bar; your DAW only gets a small connection script.
 
-## Встановлення
-
-1. Завантаж **DAW-Toolbox-….pkg** з [Releases](../../releases/latest) і відкрий його.
-2. Якщо macOS не дає відкрити файл: **Системні параметри → Приватність і безпека → Усе одно відкрити**. Це потрібно один раз, бо програма не з App Store.
-3. Натисни **Далі → Встановити**. Відкриється вікно **Set Up**:
-   - дозволи: **Accessibility** (кнопки миші й трек під мишкою) і **Screen Recording** (лише картинки плагінів);
-   - кнопки виклику;
-   - DAW, які знайшлися: залиш галочки і натисни **Connect**;
-   - **Add** - теки EQ, Dynamics, Reverb, Delay, Saturation з твоїми плагінами.
-4. Перезапусти підключені DAW.
-
-DAW перед цим треба запустити хоча б раз. Вікно **Set Up** можна відкрити знову: значок у рядку меню → **First Setup…**
-
-**Оновлення:** програма сама раз після запуску й далі двічі на добу перевіряє, чи є нова версія. Коли є, значок у рядку меню стає помаранчевим, а в його меню з'являється **Update**. Те саме внизу **Settings → General**: **Check for Updates** або **Update to …**. Скрипти в DAW програма оновлює сама, коли DAW закрита. Відкриту DAW (наприклад, під час трансляції) не чіпає: оновить, щойно її закриють.
+**Support the author:** https://send.monobank.ua/jar/9DTge4Wjbz (the same link is in the menu bar icon and in Settings → General).
 
 ## Project Manager
 
-Відкрити: **Mouse 5** (бокова кнопка миші) над DAW, у Finder або на робочому столі. Фокус не потрібен: досить навести мишку.
+Press **Mouse 5** (the side button) over your DAW, in Finder or on the desktop. No need to click into a window first: just point and press.
 
 ![Project Manager](docs/img/projects.jpg)
 
-| Що зробити | Як |
+**What it does**
+
+- **All your projects in one place.** Recent projects from the DAW first, then everything else from your project folders, with tempo, track count and date.
+- **Open with one click.** In REAPER, ⌘-click opens a project in a new tab. If you use several DAWs (or two copies of REAPER), a switch in the top right picks which one.
+- **Pin your current songs** to the top, and mark projects as **In progress** with a short note, so the songs you are working on are always one click away.
+- **Go back in time.** **Autosaves** (REAPER) and **Backups** list older versions of the project; open any of them.
+- **Templates.** Start a new song from a template, or turn any project into a template with a right-click. In Live these are the User Library templates.
+- **Renders, found for you.** **Renders N** on a project shows every mixdown it has: the app looks where the project renders to (REAPER) or in the project folder (Live). New renders show up as soon as they are written.
+  - Listen right there: double-click, ▶ or Space; a simple player with ±15 s, previous / next and a seek bar.
+  - Send a mix in two clicks: right-click → **AirDrop** or **Telegram**. Hold **⌥** to send a WAV as MP3 (or an MP3 as WAV); the app converts it for you.
+  - Drag a render straight into any app, or ⌘C / ⌘V it.
+  - Files elsewhere that look like this song's renders (Desktop, Downloads) are offered under **Maybe from this project**: **Yes, mine** or **Hide**.
+  - **Renders** next to **In progress** shows the renders of every project of this DAW at once.
+- **Details** (right-click): time you have spent on the song, project size split into audio, renders and backups, tempo and length.
+- **Safe for live work.** With **Safe mode** on, nothing opens in a DAW while it is recording.
+
+| Do this | How |
 |---|---|
-| Відкрити проєкт | клік |
-| Відкрити в новій вкладці (REAPER) | ⌘ + клік |
-| Вибрати DAW | перемикач угорі праворуч (є, коли DAW кілька) |
-| Створити проєкт | **New project** |
-| Закріпити вгорі | зірочка або перетягнути на вільне місце |
-| Позначити «в роботі» й додати нотатку | портфель |
-| Відкрити старішу версію | **Autosaves** (REAPER) або **Backups** |
-| Перейменувати, зробити шаблоном, показати у Finder | права кнопка на проєкті |
-| Подивитись деталі (час роботи, розмір, темп, тривалість) | права кнопка → **Details** |
-| Рендери проєкту | **Renders N** на плитці, поруч з **Autosaves** і **Backups** |
-| Усі рендери цієї DAW | кнопка **Renders** поруч з **In progress** |
+| Open a project | click |
+| Open in a new tab (REAPER) | ⌘ + click |
+| New project | **New project** |
+| Pin to the top | star, or drag to a free slot |
+| Mark as in progress, add a note | briefcase |
+| Open an older version | **Autosaves** (REAPER) or **Backups** |
+| Rename, make a template, show in Finder | right-click |
+| Renders of the project | **Renders N** on the tile |
 
-- **Recent** - недавні проєкти DAW, далі всі інші з твоїх тек.
-- **Templates** - шаблони DAW (у Live - User Library → Templates).
-- **Disk** - твої теки з проєктами. Додай їх кнопкою **Add folder**.
-
-У вигляді списку **Recent** можна сортувати кліком на заголовок (Name, BPM, Tracks, Modified), вдруге - навпаки. Клік на вкладку **Recent** повертає звичайний порядок. Плитки завжди йдуть від найновіших.
-
-### Рендери
-
-**Renders N** на плитці відкриває рендери цього проєкту на місці списку. Закрити: × угорі праворуч або Esc. Кнопка **Renders** поруч з **In progress** показує рендери всіх проєктів цієї DAW, з колонкою **Project**.
-
-- Програма шукає їх там, куди рендерить сам проєкт (REAPER) або в теці проєкту (Live). Нові рендери, зроблені, поки DAW працює, з'являються самі.
-- Файли, схожі за назвою, з інших місць (Робочий стіл, Завантаження) - у розділі **Maybe from this project**: **Yes, mine** або **Hide**.
-- Слухати: подвійний клік, ▶ або пробіл. Унизу простий плеєр: ±15 с, попередній і наступний, смуга перемотки.
-- Надіслати: права кнопка на рядку → **AirDrop** або **Telegram** (Telegram відкриється сам і спитає, кому надіслати). З затиснутим **⌥** пункти стають **AirDrop as MP3** / **Telegram as MP3** (для WAV) або **as WAV** (для MP3): програма сама перетворить файл. Ще можна перетягнути рядок у будь-яку програму або ⌘C і ⌘V.
-- Там же: **Copy**, **Show in Finder**, **Hide from this list**.
+Tabs: **Recent** (in list view, sort by Name, BPM, Tracks or Modified), **Templates**, and **Disk** (your project folders; add them with **Add folder**).
 
 ## Plugin Wheel
 
-Відкрити: **Mouse 4**, навівши мишку на трек у DAW.
+Point at a track in your DAW and press **Mouse 4**.
 
 ![Plugin Wheel](docs/img/wheel.jpg)
 
-Клікни папку, потім плагін: він додасться в кінець ланцюга треку під мишкою, і його вікно відкриється.
-Назад - клік у центр. Закрити - **Esc** або клік повз колесо.
+- Your plugins sorted into folders on a wheel around the cursor: EQ, Dynamics, Reverb, Delay, Saturation, or anything you like.
+- Click a folder, then a plugin: it is added to the end of the chain of the **track under the mouse**, and its window opens. You don't have to select the track first.
+- Every plugin is shown with a picture of its own interface, so you recognise it at a glance. **Capture from REAPER** takes the pictures for you; Live uses the same ones.
+- Back: click the centre. Close: **Esc** or click outside the wheel.
+- Build the wheel in **Settings → Wheel Plugins**: drag to reorder or move into a folder, Delete to remove.
 
-Папки й плагіни: **Settings → Wheel Plugins** (порядок і перенесення в теку - перетягуванням, прибрати - Delete).
-Картинки плагінів знімає **Capture from REAPER**: лише в REAPER, Live показує ті самі. Не роби цього під час запису чи ефіру.
+## Install
 
-## Налаштування
+1. Download **DAW-Toolbox-….pkg** from [Releases](../../releases/latest) and open it.
+2. If macOS won't open it: **System Settings → Privacy & Security → Open Anyway**. You need this once, because the app is not from the App Store.
+3. Click **Continue → Install**. The **Set Up** window opens:
+   - permissions: **Accessibility** (mouse buttons and the track under the mouse) and **Screen Recording** (only for plugin pictures);
+   - the buttons that open each tool;
+   - the DAWs it found: keep them ticked and click **Connect**;
+   - **Add** creates the EQ, Dynamics, Reverb, Delay and Saturation folders from your plugins.
+4. Restart the connected DAWs.
 
-Значок у рядку меню → **Settings…**
+Each DAW must have been started at least once before. To open **Set Up** again: menu bar icon → **First Setup…**
 
-- **General**: кнопки виклику (своя комбінація, наприклад ⌥ + клік коліщатком), кількість закріплених (4-16), мова, запуск разом із Mac.
-- **DAW**: список підключених. Назву можна змінити (подвійний клік). Для кожної DAW окремо вмикаються Project Manager, Plugin Wheel і **Safe mode** (поки DAW записує, проєкти в ній не відкриваються). Додати - **Connect a DAW…**, прибрати - × у рядку, Delete або права кнопка.
+**Updates:** the app checks for a new version after it starts and twice a day. When there is one, the menu bar icon turns orange and its menu shows **Update**. DAW scripts are updated only while that DAW is closed, so a DAW that is running (during a live stream, say) is never touched.
 
-## Якщо не працює
+## Settings
 
-- **Кнопка миші не реагує:** General → *macOS permissions*, обидва пункти мають бути зелені. Якщо дозвіл уже ввімкнений, вимкни й увімкни знову.
-- **DAW не відповідає:** перезапусти її і перевір у вкладці DAW, що стоїть *✓ Connected*.
-- **Написати автору:** значок у рядку меню → **Contact the Author…**
+Menu bar icon → **Settings…**
 
-## Видалення
+- **General**: the buttons for each tool (any combination, for example ⌥ + middle click), number of pinned slots (4 to 16), language (English or Ukrainian), start with your Mac.
+- **DAW**: connected DAWs. Rename with a double-click. For each one you can turn Project Manager, Plugin Wheel and **Safe mode** on or off. **Connect a DAW…** adds one; × removes it.
 
-1. Значок у рядку меню → **Quit**.
-2. Видали `DAW Toolbox.app` з `~/Applications`.
-3. Видали скрипти: `Scripts/Plugin Wheel` у теці REAPER (Options → Show REAPER resource path) і `Remote Scripts/DAWToolbox` в User Library Ableton Live.
+## Troubleshooting
 
-## Сторонні бібліотеки
+- **The mouse button does nothing:** General → *macOS permissions*, both items must be green. If a permission is already on, turn it off and on again.
+- **The DAW does not answer:** restart it and check that the DAW tab says *✓ Connected*.
+- **Contact the author:** menu bar icon → **Contact the Author…**
 
-MP3 кодує **LAME 3.100** (LGPL 2, https://lame.sourceforge.io): окрема незмінена бібліотека `Contents/Frameworks/libmp3lame.0.dylib`, текст ліцензії в `Contents/Resources/LAME-COPYING.txt`.
+## Uninstall
+
+1. Menu bar icon → **Quit**.
+2. Delete `DAW Toolbox.app` from `~/Applications`.
+3. Delete the scripts: `Scripts/Plugin Wheel` in the REAPER resource folder (Options → Show REAPER resource path) and `Remote Scripts/DAWToolbox` in the Ableton Live User Library.
+
+## Third-party code
+
+MP3 encoding uses **LAME 3.100** (LGPL 2, https://lame.sourceforge.io) as a separate, unmodified library `Contents/Frameworks/libmp3lame.0.dylib`; its licence is in `Contents/Resources/LAME-COPYING.txt`.
